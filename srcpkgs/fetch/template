@@ -1,0 +1,11 @@
+# Template file for 'fetch'
+pkgname=fetch
+version=2.3.0
+revision=1
+build_style=gnu-makefile
+short_desc="An animated 3D fetch tool for your terminal. Takes your distro's ASCII logo, turns it into a spinning 3D object, and displays live system info alongside it."
+maintainer="DataDestroyer7 <chandlerkent63@gmail.com>"
+license="ISC License"
+homepage="https://github.com/areofyl/fetch"
+distfiles="https://github.com/areofyl/fetch/archive/refs/tags/v${version}.tar.gz"
+checksum=31c92184cc3695c5fd0291961b9994ff5c5a953e1a787f208e6d15c8ceb0cbfb
