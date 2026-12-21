@@ -1,6 +1,6 @@
 # Template file for 'fetch'
 pkgname=fetch
-version=2.3.0
+version=3.0.0
 revision=1
 build_style=gnu-makefile
 short_desc="An animated 3D fetch tool for your terminal. Takes your distro's ASCII logo, turns it into a spinning 3D object, and displays live system info alongside it."
